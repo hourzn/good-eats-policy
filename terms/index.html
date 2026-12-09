@@ -1,494 +1,163 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>ProfitTracker – Terms & Conditions</title>
-  <meta name="description" content="Terms and Conditions for the ProfitTracker mobile application." />
-  <meta name="theme-color" content="#0ea5e9" />
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='0.9em' font-size='90'%3E%F0%9F%94%92%3C/text%3E%3C/svg%3E" />
-  <style>
-    :root{--bg:#0b0c10;--panel:#111318;--text:#e8eaed;--muted:#b4b8c2;--brand:#0ea5e9;--brand-2:#38bdf8;--maxw:980px}
-    @media (prefers-color-scheme: light){:root{--bg:#f7f7fb;--panel:#ffffff;--text:#0f172a;--muted:#556070}}
-    *{box-sizing:border-box}
-    body{margin:0;background:radial-gradient(1200px 600px at 20% -10%, rgba(14,165,233,.18), transparent 60%),
-                 radial-gradient(800px 400px at 90% 0%, rgba(56,189,248,.15), transparent 60%), var(--bg);
-         color:var(--text); font:16px/1.65 ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Arial}
-    a{color:var(--brand)} a:hover{color:var(--brand-2)}
-    header{position:relative;backdrop-filter:saturate(180%) blur(12px);
-      background:color-mix(in oklab, var(--bg) 86%, transparent);
-      border-bottom:1px solid color-mix(in oklab, var(--text) 10%, transparent)}
-    .nav{display:flex;gap:12px;align-items:center;max-width:var(--maxw);margin:0 auto;padding:14px 20px}
-    .logo{display:inline-flex;gap:10px;text-decoration:none;color:inherit}
-    .lock{width:28px;height:28px;display:grid;place-items:center;border-radius:9px;
-      background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;font-weight:700}
-    .wrap{max-width:var(--maxw);margin:40px auto;padding:0 20px}
-    .card{background:linear-gradient(180deg, color-mix(in oklab, var(--panel) 86%, transparent), var(--panel));
-      border:1px solid color-mix(in oklab, var(--text) 10%, transparent);border-radius:18px;box-shadow:0 10px 30px rgba(2,6,23,.35)}
-    .hero{padding:26px} .content{padding:26px}
-    .badge{display:inline-block;padding:2px 8px;font-size:.8rem;border-radius:999px;
-      background:color-mix(in oklab, var(--brand) 20%, transparent);
-      border:1px solid color-mix(in oklab, var(--brand) 40%, transparent)}
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="Good Eats Terms and Conditions: eligibility, user content, acceptable use, moderation, service terms, and app-store provisions.">
+<title>Terms and Conditions | Good Eats</title>
+<style>
+:root{color-scheme:light dark;--bg:#fafbf8;--fg:#15221e;--muted:#52645d;--line:#d1ddd6;--accent:#075e50;--card:#eef4ef}
+*{box-sizing:border-box}html{scroll-padding-top:1rem}body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.7 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}main,header,footer{max-width:900px;margin:auto;padding:1.5rem}header{padding-top:3rem}h1{font-size:clamp(2rem,7vw,3rem);line-height:1.15}h2{line-height:1.3;margin-top:2.5rem}a{color:var(--accent);text-underline-offset:.18em;overflow-wrap:anywhere}a:focus-visible{outline:3px solid var(--accent);outline-offset:4px}li{margin:.5rem 0}.brand{font-size:1.6rem;font-weight:800}.meta{color:var(--muted)}nav,.notice{padding:1.2rem;background:var(--card);border:1px solid var(--line);border-radius:16px}nav ul{margin:.3rem 0;padding-left:1.3rem}footer{border-top:1px solid var(--line);margin-top:2rem;padding-bottom:3rem}.skip{position:absolute;left:-9999px}.skip:focus{position:static;display:block;padding:1rem}address{font-style:normal}
+@media(prefers-color-scheme:dark){:root{--bg:#101814;--fg:#edf4ef;--muted:#afc1b6;--line:#3a5145;--accent:#8cdfc3;--card:#1c2b23}}
+@media(max-width:600px){body{font-size:16px}main,header,footer{padding:1rem}}
+@media print{body{background:white;color:black;font-size:11pt}nav,.skip{display:none}a{color:inherit}h2{break-after:avoid}}
+</style>
 </head>
-<body>
-  <header>
-    <nav class="nav">
-      <a class="logo" href="../" aria-label="ProfitTracker">
-        <span class="lock">PT</span>
-        <span>ProfitTracker • Policies</span>
-      </a>
-      <a href="../" class="badge" style="margin-left:auto">Privacy Policy</a>
-      <a href="./" class="badge">Terms &amp; Conditions</a>
-    </nav>
-  </header>
-
-  <main class="wrap">
-    <section class="card hero">
-      <h1>Terms and Conditions</h1>
-      <div class="badge">Last Updated: December 24, 2025</div>
-    </section>
-
-    <article class="card content">
-      <h2 id="1-acceptance-of-terms">1. Acceptance of Terms</h2>
-      <p>By downloading, installing, or using ProfitTracker ("the App"), you agree to be bound by these Terms and Conditions. If you do not agree to these terms, please do not use the App.</p>
-
-      <h2 id="2-description-of-service">2. Description of Service</h2>
-      <p>ProfitTracker is a comprehensive business management application that helps users track sales, expenses, inventory, and profit margins. The App provides:</p>
-      <ul>
-        <li>Sales transaction recording and management with product photos</li>
-        <li>Expense tracking and categorization with receipt photos</li>
-        <li>Inventory management (track items before selling, mark as sold with automatic sale creation, partial quantity support)</li>
-        <li>Multi-business management (create and switch between multiple business profiles, set default business)</li>
-        <li>Profit calculation and analytics with interactive charts</li>
-        <li>Advanced analytics (revenue breakdowns, expense breakdowns, profit trends)</li>
-        <li>P&L Calendar (visual monthly calendar showing daily sales, expenses, and profits)</li>
-        <li>Category customization for sales and expenses</li>
-        <li>Saved filter presets with multi-category selection, search functionality, and edit capability</li>
-        <li>Data visualization and reporting</li>
-        <li>CSV export functionality (free tier)</li>
-        <li>Excel export with advanced formatting, filters, charts, and profit analysis (Premium only)</li>
-        <li>Product image and receipt photo uploads with secure cloud storage</li>
-        <li>Biometric authentication (Face ID, Touch ID, Fingerprint) - optional</li>
-        <li>Dark mode and light mode themes with liquid glass design</li>
-        <li>Currency support with customizable settings</li>
-        <li>Milestone celebrations for profit achievements</li>
-        <li>Free tier: Limited to 15 sales and 15 expenses (inventory unlimited on free tier)</li>
-        <li>Premium subscription: Unlimited transactions, inventory uploads, and advanced features</li>
-      </ul>
-
-      <h2 id="3-user-accounts">3. User Accounts</h2>
-      <h3 id="31-account-creation">3.1 Account Creation</h3>
-      <ul>
-        <li>You must create an account to use the App</li>
-        <li>You must provide accurate and complete information during registration:
-          <ul>
-            <li>Email address (required)</li>
-            <li>Password (required, minimum 8 characters)</li>
-            <li>First name (required)</li>
-            <li>Last name (required)</li>
-            <li>Phone number (optional, but can be updated later in Settings)</li>
-          </ul>
-        </li>
-        <li>You are responsible for maintaining the security of your account credentials</li>
-        <li>You must be at least 13 years of age to use the App</li>
-      </ul>
-      <h3 id="32-account-security">3.2 Account Security</h3>
-      <ul>
-        <li>You are responsible for all activities that occur under your account</li>
-        <li>Notify us immediately of any unauthorized access</li>
-        <li>We are not liable for any loss resulting from unauthorized account use</li>
-      </ul>
-
-      <h2 id="4-subscription-and-payments">4. Subscription and Payments</h2>
-      <h3 id="41-free-tier">4.1 Free Tier</h3>
-      <ul>
-        <li>Limited to 15 sales transactions</li>
-        <li>Limited to 15 expense entries</li>
-        <li>Unlimited inventory items (can track items before selling)</li>
-        <li>Basic analytics and reporting</li>
-        <li>CSV export functionality</li>
-        <li>Access to core features (multi-business, category customization, P&L calendar, saved filters)</li>
-      </ul>
-      <h3 id="42-premium-subscription">4.2 Premium Subscription</h3>
-      <ul>
-        <li>Priced at $9.99 USD per month or $99.99 USD per year (save 17%)</li>
-        <li>Prices may vary by region and currency</li>
-        <li>Unlimited sales and expense entries</li>
-        <li>Unlimited inventory item uploads with photos</li>
-        <li>Advanced analytics and features</li>
-        <li>Excel export with advanced formatting, filters, monthly charts, and profit analysis</li>
-        <li>Product image and receipt photo uploads with cloud storage</li>
-        <li>Priority support</li>
-        <li>Billed through Apple App Store or Google Play Store</li>
-        <li>Automatically renews unless cancelled 24 hours before the end of the billing period</li>
-        <li>Managed through RevenueCat subscription platform</li>
-        <li>Free trial available (length varies by promotion)</li>
-      </ul>
-      <h3 id="43-subscription-management">4.3 Subscription Management</h3>
-      <ul>
-        <li>View subscription status in Settings</li>
-        <li>Cancel subscription through Apple App Store or Google Play Store (not within the App)</li>
-        <li>Cancellation takes effect at the end of the current billing period</li>
-        <li>No partial refunds for unused time within a billing period</li>
-        <li>Premium features remain accessible until subscription expires</li>
-      </ul>
-      <h3 id="44-refunds">4.4 Refunds</h3>
-      <ul>
-        <li>Refund requests are handled by Apple App Store or Google Play Store according to their respective policies</li>
-        <li>We do not have direct control over refund processing</li>
-        <li>Contact Apple or Google support for refund inquiries</li>
-      </ul>
-      <h3 id="45-price-changes">4.5 Price Changes</h3>
-      <ul>
-        <li>We reserve the right to modify subscription prices with 30 days' notice</li>
-        <li>Existing subscribers will be notified of price changes via email and in-app notification</li>
-        <li>Price changes will not affect your current billing period</li>
-      </ul>
-
-      <h2 id="5-user-data-and-content">5. User Data and Content</h2>
-      <h3 id="51-your-data">5.1 Your Data</h3>
-      <ul>
-        <li>You retain all rights to the data you enter into the App (sales, expenses, inventory, business information)</li>
-        <li>You are responsible for the accuracy of your data</li>
-        <li>You grant us a license to process your data solely to provide the App's services</li>
-        <li>We will not use your data for any purpose other than providing the App's functionality</li>
-      </ul>
-      <h3 id="52-uploaded-content">5.2 Uploaded Content</h3>
-      <ul>
-        <li>When you upload product images, inventory photos, or receipt photos, you represent that:
-          <ul>
-            <li>You own the images or have the right to upload them</li>
-            <li>The images do not violate any copyright, trademark, or other intellectual property rights</li>
-            <li>The images do not contain illegal, offensive, or inappropriate content</li>
-          </ul>
-        </li>
-        <li>We reserve the right to remove any uploaded content that violates these terms</li>
-        <li>Uploaded images are stored securely and are only accessible by you</li>
-        <li>Images are accessed via temporary signed URLs (7-day expiry, automatically refreshed)</li>
-        <li>Premium subscribers can upload unlimited images; free tier users cannot upload images</li>
-      </ul>
-
-      <h3 id="53-saved-filters">5.3 Saved Filters</h3>
-      <ul>
-        <li>You can create saved filter presets with custom names, category selections, and search terms</li>
-        <li>Saved filters are stored locally on your device (AsyncStorage) for offline access</li>
-        <li>You can edit or delete saved filter presets at any time</li>
-        <li>If you delete a saved filter that is currently active, the active filter will be automatically cleared</li>
-        <li>Saved filters are specific to each page (sales, expenses, inventory)</li>
-      </ul>
-
-      <h3 id="54-data-storage">5.4 Data Storage</h3>
-      <ul>
-        <li>All data is stored securely using Supabase cloud infrastructure (United States)</li>
-        <li>Data is encrypted in transit using industry-standard SSL/TLS</li>
-        <li>Database access is protected by Row Level Security (RLS) policies</li>
-        <li>We implement reasonable security measures to protect your data</li>
-        <li>Some data is cached locally on your device for offline access and performance (sales, expenses, inventory, saved filters, milestone achievements)</li>
-      </ul>
-      <h3 id="55-data-backup">5.5 Data Backup</h3>
-      <ul>
-        <li>You are responsible for maintaining backups of your data</li>
-        <li>We recommend regularly exporting your data using the CSV or Excel export features</li>
-        <li>While we maintain backups for disaster recovery, we do not guarantee data recovery in all circumstances</li>
-        <li>Data backups are retained for up to 90 days after account deletion</li>
-      </ul>
-
-      <h2 id="6-inventory-management">6. Inventory Management</h2>
-      <h3 id="61-inventory-tracking">6.1 Inventory Tracking</h3>
-      <ul>
-        <li>The App allows you to track items before they are sold</li>
-        <li>You can record purchase prices, quantities, dates, categories, and photos for inventory items</li>
-        <li>Inventory items remain in your inventory until marked as sold or manually deleted</li>
-      </ul>
-      <h3 id="62-mark-as-sold">6.2 Mark as Sold</h3>
-      <ul>
-        <li>When you mark an inventory item as sold, a sale record is automatically created</li>
-        <li>Partial quantity sales are supported (e.g., selling 5 of 10 items)</li>
-        <li>When partially sold, the remaining quantity stays in your inventory</li>
-        <li>When fully sold, the inventory item is removed from your inventory</li>
-        <li>Sale records include: sale price, sale date, quantity sold, and calculated profit</li>
-      </ul>
-      <h3 id="63-inventory-limits">6.3 Inventory Limits</h3>
-      <ul>
-        <li>Free tier users are limited to 15 inventory items</li>
-        <li>Premium users have unlimited inventory items</li>
-        <li>Inventory limits are separate from sales and expense limits</li>
-      </ul>
-
-      <h2 id="7-prohibited-uses">7. Prohibited Uses</h2>
-      <p>You agree NOT to:</p>
-      <ul>
-        <li>Use the App for any illegal purpose or in violation of any laws</li>
-        <li>Attempt to gain unauthorized access to the App or its systems</li>
-        <li>Interfere with or disrupt the App's operation or servers</li>
-        <li>Share your account credentials with others</li>
-        <li>Create multiple accounts to circumvent free tier limitations</li>
-        <li>Use automated systems, bots, or scripts to access the App without permission</li>
-        <li>Reverse engineer, decompile, or disassemble the App</li>
-        <li>Remove or modify any proprietary notices or labels</li>
-        <li>Upload images that violate copyright, trademark, or other intellectual property rights</li>
-        <li>Upload images containing illegal, offensive, harmful, or inappropriate content</li>
-        <li>Use the App to store or transmit malicious code or viruses</li>
-        <li>Attempt to scrape or extract data using automated means</li>
-        <li>Impersonate another person or entity</li>
-        <li>Violate any applicable export laws or regulations</li>
-        <li>Abuse the saved filter feature to store excessive amounts of data</li>
-        <li>Manipulate milestone achievements or other gamification features</li>
-      </ul>
-
-      <h2 id="8-third-party-integrations">8. Third-Party Integrations and Permissions</h2>
-      <h3 id="81-camera-photo-library">8.1 Camera and Photo Library Access</h3>
-      <ul>
-        <li>The App requests access to your device's camera and photo library to upload product images, inventory photos, and receipt photos</li>
-        <li>This permission is optional - you can use the App without granting camera/photo access</li>
-        <li>Camera/photo access is required for Premium subscribers to upload images</li>
-        <li>You can revoke these permissions at any time in your device settings</li>
-        <li>We only access the specific photos you choose to upload</li>
-        <li>Permissions are requested with clear explanations (NSPhotoLibraryUsageDescription, NSCameraUsageDescription)</li>
-      </ul>
-      <h3 id="82-biometric-authentication">8.2 Biometric Authentication (Optional)</h3>
-      <ul>
-        <li>The App offers optional biometric authentication (Face ID, Touch ID, Fingerprint)</li>
-        <li>This feature is entirely optional and can be enabled or disabled at any time in Settings</li>
-        <li>Your biometric data (fingerprint, face scan) NEVER leaves your device and is NOT transmitted to our servers</li>
-        <li>We only store your user ID and email (encrypted) on your device using Expo SecureStore</li>
-        <li>The biometric authentication uses your device's native biometric system</li>
-        <li>Disabling biometric authentication removes stored credentials from your device</li>
-        <li>You are responsible for securing your device's biometric features</li>
-      </ul>
-      </ul>
-      <h3 id="82-biometric-authentication">8.2 Biometric Authentication (Optional)</h3>
-      <ul>
-        <li>The App offers optional biometric authentication (Face ID, Touch ID, Fingerprint)</li>
-        <li>This feature is entirely optional and can be enabled or disabled at any time in Settings</li>
-        <li>Your biometric data (fingerprint, face scan) NEVER leaves your device and is NOT transmitted to our servers</li>
-        <li>We only store your user ID and email (encrypted) on your device using Expo SecureStore</li>
-        <li>The biometric authentication uses your device's native biometric system</li>
-        <li>Disabling biometric authentication removes stored credentials from your device</li>
-      </ul>
-      <h3 id="83-future-integrations">8.3 Future Third-Party Integrations</h3>
-      <ul>
-        <li>The App may offer integrations with third-party platforms (e.g., eBay, Shopify, Etsy, Amazon) in the future</li>
-        <li>Use of these integrations is subject to the third party's terms and conditions</li>
-        <li>We are not responsible for third-party service availability, functionality, or data practices</li>
-        <li>You can disconnect integrations at any time</li>
-      </ul>
-      <h3 id="84-data-import">8.4 Data Import</h3>
-      <ul>
-        <li>When using integrations, you authorize us to access and import data from connected platforms</li>
-        <li>You are responsible for ensuring you have the right to import and use such data</li>
-        <li>Imported data is subject to the same storage and security practices as manually entered data</li>
-      </ul>
-
-      <h2 id="9-intellectual-property">9. Intellectual Property</h2>
-      <h3 id="91-app-ownership">9.1 App Ownership</h3>
-      <ul>
-        <li>The App and its original content, features, and functionality are owned by ProfitTracker</li>
-        <li>The App is protected by copyright, trademark, and other intellectual property laws</li>
-      </ul>
-      <h3 id="92-trademarks">9.2 Trademarks</h3>
-      <ul>
-        <li>ProfitTracker name and logo are our trademarks</li>
-        <li>You may not use our trademarks without prior written permission</li>
-      </ul>
-
-      <h2 id="10-disclaimer-of-warranties">10. Disclaimer of Warranties</h2>
-      <p>THE APP IS PROVIDED "AS IS" AND "AS AVAILABLE" WITHOUT WARRANTIES OF ANY KIND, EITHER EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO:</p>
-      <ul>
-        <li>Warranties of merchantability or fitness for a particular purpose</li>
-        <li>Accuracy, reliability, or completeness of content (including tax calculations, profit calculations, inventory tracking, cost basis calculations, analytics)</li>
-        <li>Uninterrupted or error-free operation</li>
-        <li>Security or freedom from viruses or harmful components</li>
-        <li>Accuracy of data synchronization across devices</li>
-        <li>Compatibility with all device models, operating systems, or future OS updates</li>
-        <li>Availability of third-party services (Supabase, RevenueCat, Apple, Google)</li>
-        <li>Quality or functionality of biometric authentication on all devices</li>
-        <li>Accuracy of imported data from third-party integrations</li>
-        <li>Proper functioning of saved filter presets across app updates</li>
-        <li>Accuracy of inventory stock levels and sold quantities</li>
-        <li>Timing or display of milestone celebrations</li>
-      </ul>
-
-      <h2 id="11-limitation-of-liability">11. Limitation of Liability</h2>
-      <p>TO THE MAXIMUM EXTENT PERMITTED BY LAW:</p>
-      <ul>
-        <li>We are not liable for any indirect, incidental, special, consequential, or punitive damages</li>
-        <li>We are not liable for lost profits, data, or business opportunities</li>
-        <li>Our total liability shall not exceed the amount you paid for the subscription in the past 12 months (or $100 USD if you're using the free tier)</li>
-        <li>We are not responsible for tax calculation accuracy - consult a tax professional</li>
-        <li>We are not liable for data loss if you fail to maintain backups via export features</li>
-        <li>We are not responsible for third-party service failures (Supabase, RevenueCat, Apple, Google)</li>
-        <li>We are not liable for unauthorized access resulting from your failure to secure your account</li>
-        <li>We are not responsible for device-specific issues (biometric hardware, camera/photo access)</li>
-        <li>We are not liable for any damage resulting from use of imported data from third-party integrations</li>
-        <li>We are not responsible for inventory tracking errors or stock discrepancies</li>
-        <li>We are not liable for inaccurate profit calculations resulting from incorrect cost basis or data entry</li>
-        <li>We are not responsible for loss of saved filter presets due to device changes or data loss</li>
-      </ul>
-
-      <h2 id="12-tax-disclaimer">12. Tax Disclaimer</h2>
-      <ul>
-        <li>The App provides tools to estimate taxes based on your inputs and selected state/province tax rates</li>
-        <li>Tax calculations are estimates only and should not be considered professional tax advice</li>
-        <li>You are solely responsible for the accuracy of your tax filings and compliance with applicable tax laws</li>
-        <li>The App is not a substitute for professional tax, accounting, or financial advice</li>
-        <li>Consult a qualified tax professional, accountant, or CPA for tax guidance and filing assistance</li>
-        <li>We are not liable for any tax-related penalties, interest, or issues arising from use of the App</li>
-        <li>Tax rates in the App are based on general state sales tax rates and may not reflect:
-          <ul>
-            <li>Local county or city taxes</li>
-            <li>Special tax districts</li>
-            <li>Tax exemptions or special circumstances</li>
-            <li>Changes in tax laws or rates</li>
-            <li>Inventory cost basis adjustments</li>
-            <li>Depreciation or amortization</li>
-          </ul>
-        </li>
-        <li>You should verify all tax calculations with a tax professional before filing</li>
-      </ul>
-
-      <h2 id="13-inventory-management-disclaimer">13. Inventory Management Disclaimer</h2>
-      <ul>
-        <li>The inventory management feature is provided as a convenience tool to help track items before you sell them</li>
-        <li>You are responsible for the accuracy of:
-          <ul>
-            <li>Purchase prices and cost basis</li>
-            <li>Quantity counts and stock levels</li>
-            <li>Photos and descriptions</li>
-            <li>Marking items as sold with correct quantities</li>
-          </ul>
-        </li>
-        <li>The App automatically creates sales when you mark inventory as sold, using the data you entered</li>
-        <li>You should verify that automatically generated sales are accurate before relying on them for accounting or tax purposes</li>
-        <li>We are not responsible for:
-          <ul>
-            <li>Inventory valuation errors</li>
-            <li>Stock discrepancies</li>
-            <li>Loss or theft of physical inventory</li>
-            <li>Errors in cost of goods sold (COGS) calculations</li>
-            <li>Inaccurate profit margins due to incorrect inventory data</li>
-          </ul>
-        </li>
-      </ul>
-
-      <h2 id="14-account-termination">14. Account Termination</h2>
-      <h3 id="141-by-you">14.1 By You</h3>
-      <ul>
-        <li>You may delete your account at any time through the App settings (Settings &gt; Danger Zone &gt; Delete Account)</li>
-        <li>Account deletion is permanent and cannot be undone</li>
-        <li>You will be required to type "DELETE" to confirm account deletion</li>
-        <li>All your data will be permanently deleted within 30 days, including:
-          <ul>
-            <li>All sales, expense, and inventory transactions</li>
-            <li>Business profiles and default business settings</li>
-            <li>Saved filter presets</li>
-            <li>Uploaded product images and receipt photos</li>
-            <li>Account credentials and profile information (email, password, first name, last name, phone number)</li>
-            <li>Biometric credentials stored on your device (if enabled)</li>
-            <li>Cached data on your device (sales, expenses, inventory, filters, milestones)</li>
-          </ul>
-        </li>
-        <li>The deletion process uses a secure Supabase Edge Function that ensures complete data removal with cascading deletes across all related tables and storage buckets</li>
-        <li>Backup copies are purged within 90 days</li>
-      </ul>
-      <h3 id="142-by-us">14.2 By Us</h3>
-      <p>We may suspend or terminate your account if:</p>
-      <ul>
-        <li>You violate these Terms and Conditions</li>
-        <li>You engage in fraudulent or illegal activity</li>
-        <li>You upload inappropriate or illegal content</li>
-        <li>Your account has been inactive for an extended period (typically more than 2 years)</li>
-        <li>Required by law or legal process</li>
-        <li>You repeatedly violate our policies after warnings</li>
-        <li>You abuse the saved filter feature or other App features</li>
-      </ul>
-      <h3 id="143-effect-of-termination">14.3 Effect of Termination</h3>
-      <ul>
-        <li>Upon termination, your right to use the App immediately ceases</li>
-        <li>We are not liable for any loss of data or content resulting from termination</li>
-        <li>Subscription fees are non-refundable except as required by law</li>
-        <li>You may lose access to any data that has not been exported</li>
-      </ul>
-
-      <h2 id="15-modifications-to-the-app">15. Modifications to the App</h2>
-      <ul>
-        <li>We reserve the right to modify or discontinue the App at any time</li>
-        <li>We may update features, functionality, or design without notice</li>
-        <li>We are not liable for any modifications or discontinuation</li>
-      </ul>
-
-      <h2 id="16-modifications-to-terms">16. Modifications to Terms</h2>
-      <ul>
-        <li>We may update these Terms and Conditions at any time</li>
-        <li>Changes will be posted in the App with an updated "Last Updated" date</li>
-        <li>Continued use of the App after changes constitutes acceptance</li>
-        <li>Material changes will be communicated via email or in-app notification</li>
-      </ul>
-
-      <h2 id="17-governing-law">17. Governing Law</h2>
-      <ul>
-        <li>These Terms are governed by the laws of the United States</li>
-        <li>Any disputes shall be resolved in the appropriate courts</li>
-        <li>If any provision is found unenforceable, the remaining provisions remain in effect</li>
-      </ul>
-
-      <h2 id="18-contact-information">18. Contact Information</h2>
-      <p>For questions about these Terms and Conditions, please contact us at:</p>
-      <ul>
-        <li>Email: <a href="mailto:profittrackerbusiness@gmail.com">profittrackerbusiness@gmail.com</a></li>
-        <li>Privacy Policy: <a href="https://hourzn.github.io/profit-tracker-policy/#/privacy" target="_blank" rel="noopener">https://hourzn.github.io/profit-tracker-policy/#/privacy</a></li>
-        <li>Terms &amp; Conditions: <a href="https://hourzn.github.io/profit-tracker-policy/terms/" target="_blank" rel="noopener">https://hourzn.github.io/profit-tracker-policy/terms/</a></li>
-      </ul>
-      <p>We will respond to inquiries within 30 days.</p>
-
-      <h2 id="19-severability">19. Severability</h2>
-      <p>If any provision of these Terms is held to be invalid or unenforceable, the remaining provisions shall continue in full force and effect.</p>
-
-      <h2 id="20-entire-agreement">20. Entire Agreement</h2>
-      <p>These Terms and Conditions, together with our Privacy Policy, constitute the entire agreement between you and ProfitTracker regarding the use of the App.</p>
-
-      <h2 id="21-feature-specific-terms">21. Feature-Specific Terms</h2>
-      <h3 id="211-inventory-management">21.1 Inventory Management</h3>
-      <ul>
-        <li>Inventory items can be created with purchase prices, quantities, and photos</li>
-        <li>Marking inventory as sold automatically creates a sale transaction with the profit calculated from your cost basis</li>
-        <li>Partial quantity selling is supported (e.g., sell 5 of 10 items)</li>
-        <li>You can view remaining stock and total invested value in the inventory page</li>
-        <li>Premium subscribers can upload photos to inventory items; free tier users can create inventory without photos</li>
-      </ul>
-
-      <h3 id="212-saved-filters">21.2 Saved Filters</h3>
-      <ul>
-        <li>You can create named filter presets with multi-category selection, search terms, and date ranges</li>
-        <li>Saved filters are stored locally on your device using AsyncStorage</li>
-        <li>Each page (sales, expenses, inventory) has its own set of saved filters</li>
-        <li>You can edit, apply, or delete saved filters at any time</li>
-        <li>If you delete an active filter, it will be automatically cleared from the current view</li>
-        <li>Saved filters are not synced across devices (stored locally only)</li>
-      </ul>
-
-      <h3 id="213-default-business">21.3 Default Business</h3>
-      <ul>
-        <li>You can set a default business in Settings that will open automatically when you launch the App</li>
-        <li>This streamlines your workflow if you primarily work with one business</li>
-        <li>You can change or remove the default business at any time</li>
-        <li>The default business setting is stored locally on your device</li>
-      </ul>
-
-      <h3 id="214-milestone-celebrations">21.4 Milestone Celebrations</h3>
-      <ul>
-        <li>The App celebrates profit milestones at key thresholds ($100, $500, $1,000, $5,000, $10,000, etc.)</li>
-        <li>Milestone achievements are stored locally to prevent duplicate celebrations</li>
-        <li>Milestones are based on your total net profit across all businesses</li>
-        <li>You can dismiss milestone modals at any time</li>
-        <li>We are not responsible for timing or display accuracy of milestone celebrations</li>
-      </ul>
-
-      <hr />
-      <p>By using ProfitTracker, you acknowledge that you have read, understood, and agree to be bound by these Terms and Conditions.</p>
-      <p><strong>Last Updated: December 24, 2025</strong></p>
-    </article>
-  </main>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<header>
+  <p class="brand">good eats.</p>
+  <h1>Terms and Conditions</h1>
+  <p class="meta">Effective and last updated: <time datetime="2026-12-09">December 9, 2026</time></p>
+  <p>These Terms govern the Good Eats app and related services, operated by Joshua Hou, an individual developer ("we", "us"). Please also read the <a href="../privacy/">Privacy Policy</a> for how we handle your information.</p>
+  <nav aria-label="Legal navigation"><a href="../privacy/">Privacy Policy</a> &middot; <a href="../privacy/#delete-account">Delete your account</a> &middot; <a href="#contact">Contact</a></nav>
+</header>
+<main id="main">
+<aside class="notice" aria-label="Zero tolerance">
+  <strong>Zero tolerance:</strong> there is no place on Good Eats for objectionable content or abusive users. You can report any plate, comment, reaction, review, list, or profile and block any user from inside the app. We review reports within 24 hours and remove content and accounts that break these rules.
+</aside>
+<nav aria-label="Contents"><ul>
+  <li><a href="#agreement">Agreement and eligibility</a></li>
+  <li><a href="#account">Your account</a></li>
+  <li><a href="#content">Your content and visibility</a></li>
+  <li><a href="#rules">Acceptable use</a></li>
+  <li><a href="#moderation">Reporting and moderation</a></li>
+  <li><a href="#third-party">Outside services and attribution</a></li>
+  <li><a href="#safety">Food and personal safety</a></li>
+  <li><a href="#license">App license and ownership</a></li>
+  <li><a href="#copyright">Copyright notices</a></li>
+  <li><a href="#availability">Availability and disclaimers</a></li>
+  <li><a href="#liability">Liability and consumer rights</a></li>
+  <li><a href="#termination">Termination and deletion</a></li>
+  <li><a href="#stores">Apple and Google</a></li>
+  <li><a href="#disputes">Disputes and general terms</a></li>
+  <li><a href="#changes">Changes and notices</a></li>
+  <li><a href="#contact">Contact</a></li>
+</ul></nav>
+<section aria-labelledby="agreement">
+  <h2 id="agreement">1. Agreement and eligibility</h2>
+  <p>By creating an account or using Good Eats, you agree to these Terms to the extent enforceable under applicable law. If you do not agree, do not use the service. The Privacy Policy explains our processing; accepting these Terms does not replace permission prompts or consent required by privacy law.</p>
+  <p>You must be at least 13, or the higher age required for this service where you live. If you are not legally able to agree on your own, you need a parent or guardian's permission as required by law. We do not currently verify age. Do not use the service if legally prohibited or if your account has been suspended and we have not authorized your return.</p>
+</section>
+<section aria-labelledby="account">
+  <h2 id="account">2. Your account</h2>
+  <ul>
+    <li>Use accurate information and only a phone number or Apple or Google account you are entitled to use. Do not impersonate others or misrepresent affiliations.</li>
+    <li>Protect your device and sign-in credentials. Do not share verification codes. Tell us promptly if someone may have accessed your account without permission.</li>
+    <li>Your username, display name, and profile photo identify you in the app. A provider-supplied name can become your display name. Check what is visible before posting.</li>
+    <li>Do not create accounts to evade restrictions, manipulate ratings, or harass others. We may restrict accounts and names that violate these Terms, subject to applicable law.</li>
+  </ul>
+</section>
+<section aria-labelledby="content">
+  <h2 id="content">3. Your content and its audience</h2>
+  <p>You retain rights in the content you submit. You grant us a non-exclusive, worldwide, royalty-free license to host, store, reproduce, resize, transmit, and display it only as needed to provide, support, secure, and moderate Good Eats, consistent with your audience settings and the Privacy Policy. This does not grant a general right to sell your photos or use them in unrelated advertising.</p>
+  <p>You must have the rights and permissions needed to submit content and permit this use. Do not post another person's private information or identifiable photo without a lawful basis and appropriate permission. Respect a person's request to remove their image; contact us if no removal control is available.</p>
+  <ul>
+    <li>Plates, comments, and reactions are subject to foodie access and the daily posting rule.</li>
+    <li>Ratings and reviews are visible to signed-in users generally. Profile and review photo files can be opened by anyone who has their direct URL.</li>
+    <li>Lists follow their visibility settings and sharing membership. Public lists may be featured.</li>
+    <li>Saved places, pins, photos, and notification previews can reveal personal information. Others may keep copies or screenshots. See <a href="../privacy/#visibility">visibility details</a>.</li>
+  </ul>
+  <p>The operational license ends when content is deleted, except for copies reasonably retained in backups or as legally required, until their retention ends. We cannot revoke copies independently saved by other users. Feedback may be used to improve Good Eats without compensation, subject to your privacy rights.</p>
+</section>
+<section aria-labelledby="rules">
+  <h2 id="rules">4. Acceptable use and objectionable content</h2>
+  <p>Good Eats is for sharing food and honest restaurant experiences. We prohibit:</p>
+  <ul>
+    <li>Sexual exploitation or abuse of children, grooming, child sexual abuse material, or content endangering children.</li>
+    <li>Pornography, sexual content, non-consensual intimate imagery, or nudity.</li>
+    <li>Harassment, stalking, bullying, threats, or hateful attacks on protected characteristics.</li>
+    <li>Graphic violence, instructions or encouragement for self-harm, or promotion of dangerous conduct or eating disorders.</li>
+    <li>Unlawful conduct, illegal goods or services, scams, phishing, malware, or spam.</li>
+    <li>Doxxing, unauthorized personal information, impersonation, or infringements of intellectual property or privacy rights.</li>
+    <li>Fake, paid, rewarded, or coordinated reviews; undisclosed conflicts of interest; reviews of places you have not visited; or manipulating ratings.</li>
+    <li>Using requests, nudges, lists, or recommendations to spam, pressure, or harass other users.</li>
+    <li>Bypassing audience restrictions, authentication, daily access rules, or rate limits; unauthorized scraping or account access; or disrupting the service. These restrictions do not prohibit activity that applicable law expressly permits.</li>
+  </ul>
+  <p>We have zero tolerance for objectionable content or abusive users. Violations can lead to immediate removal of content and termination of the account without warning. Do not upload content you would not be permitted to share with its intended audience. These rules apply to names, photos, comments, reviews, lists, recommendations, and all other contributions.</p>
+</section>
+<section aria-labelledby="moderation">
+  <h2 id="moderation">5. Reporting, child safety, and moderation</h2>
+  <p><strong>Report in the app:</strong> tap the <strong>&hellip;</strong> menu on a plate, comment, review, list, or profile (or <strong>report</strong> on a reaction selfie), choose <strong>report</strong>, and pick a reason. Reports are private; the person is not told who reported them. The reported item is hidden from you immediately and the operator is notified.</p>
+  <p><strong>Block in the app:</strong> from the same menu, choose <strong>block</strong>. Blocking ends any foodie connection, stops either of you from seeing the other's content or sending foodie requests, and is not announced to the other person. Manage blocked users in <strong>Settings &rarr; blocked foodies</strong>.</p>
+  <p>We do not run automatic content scanning; we act on reports and on violations we find. We review reports within 24 hours, with priority for dangerous or illegal content. We may investigate, restrict access, remove content, disconnect accounts, suspend or terminate accounts, preserve evidence where lawful, and report illegal material to competent authorities as required. We do not have to wait for a report to act on a violation we discover.</p>
+  <p>We prohibit child sexual abuse and exploitation. Do not send or redistribute suspected abuse material. For immediate danger contact local emergency services. Reports can also be made to the <a href="https://report.cybertip.org/">NCMEC CyberTipline</a> or the appropriate local authority. This public reporting link is not a substitute for our moderation responsibilities.</p>
+  <p>If you disagree with a moderation action, contact us, identify the affected account or content, and explain why you believe it was a mistake. We will review the appeal. You can also <a href="#contact">contact us</a> to report something outside the app; do not post private or explicit material in a public issue.</p>
+</section>
+<section aria-labelledby="third-party">
+  <h2 id="third-party">6. Outside services and data sources</h2>
+  <p>Good Eats uses Supabase, Bird, Expo, Apple, Google (including Firebase Cloud Messaging on configured Android builds), and map/search providers described in the <a href="../privacy/#providers">Privacy Policy</a>. Third-party services, sign-in providers, operating systems, and your mobile carrier have their own applicable terms and policies.</p>
+  <ul>
+    <li>Place data includes <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a> under the Open Database License. Photon search is provided by Komoot; Overpass is used for area lookups.</li>
+    <li>Maps use Apple Maps on iPhone and Google Maps on Android where configured. Music metadata, artwork, and previews are provided through Apple services. A song link is not a transfer of music ownership or a license to redistribute music.</li>
+    <li>Venue information, ratings, opening times, addresses, prices, and recommendations can be inaccurate or outdated. We do not guarantee them or endorse a restaurant.</li>
+    <li>Trademarks belong to their owners. Good Eats is not affiliated with or endorsed by those companies or venues.</li>
+  </ul>
+  <p>The app is currently free and offers no subscriptions, purchases, advertising, or marketing SMS. Your carrier or internet provider may charge for data or requested sign-in texts. Any future paid features would need appropriate additional disclosures and terms before use.</p>
+</section>
+<section aria-labelledby="safety">
+  <h2 id="safety">7. Food, allergies, health, and personal safety</h2>
+  <p>Posts and reviews are personal opinions, not medical, nutritional, or allergy advice. Check allergens, ingredients, cross-contact risks, opening hours, and suitability directly with the restaurant. Use your judgment when sharing where you are or meeting people. Good Eats is not an emergency service.</p>
+</section>
+<section aria-labelledby="license">
+  <h2 id="license">8. App license and ownership</h2>
+  <p>Subject to these Terms and applicable store rules, we grant you a limited, non-exclusive, non-transferable license to use Good Eats for personal, non-commercial purposes. Good Eats branding, original interface, and materials belong to their respective rights holders. User contributions remain subject to section 3. Open-source components retain their own licenses; publishing source code does not remove third-party license obligations or these service rules.</p>
+  <p>For iOS distribution, Apple's <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">standard Licensed Application End User License Agreement</a> governs the app license unless a valid custom EULA is supplied through App Store Connect. These Terms supplement that license as service terms; they are not a representation that a custom EULA has been submitted. Mandatory store usage rules and rights applicable to Family Sharing or volume purchasing remain unaffected.</p>
+</section>
+<section aria-labelledby="copyright">
+  <h2 id="copyright">9. Copyright and rights complaints</h2>
+  <p>Contact us if you believe content infringes your rights. Identify the work or right, the affected account and content, your authority to act, and a way to reply. For a formal copyright notice, provide the statements, signature, and contact details required by applicable law through a private channel, not a public issue. We may remove content and restrict repeat infringers, while respecting applicable notice and appeal requirements. No designated DMCA agent or legal safe-harbor status is claimed by this page.</p>
+</section>
+<section aria-labelledby="availability">
+  <h2 id="availability">10. Availability, updates, and disclaimers</h2>
+  <p>We may maintain, update, limit, or discontinue features, with notice where required. Some changes require installing a new app version. We do not promise continuous availability, compatibility with every device, error-free operation, or permanent storage. Keep copies of content you need.</p>
+  <p>To the maximum extent permitted by applicable law, the service is provided "as is" and "as available", without implied warranties of merchantability, fitness for a particular purpose, or non-infringement. This does not override statutory guarantees or obligations we cannot lawfully exclude.</p>
+</section>
+<section aria-labelledby="liability">
+  <h2 id="liability">11. Liability and consumer rights</h2>
+  <p>To the extent permitted by applicable law, we are not liable for indirect or consequential loss, lost profits, or loss of goodwill resulting from use of the service. We do not exclude or limit liability for fraud, willful misconduct, death or personal injury caused by negligence where prohibited, or any liability or consumer remedy that cannot lawfully be excluded or limited.</p>
+  <p>Nothing here removes rights under mandatory consumer or privacy laws. Statements about other users or providers do not excuse our own non-excludable duties. Where a disclaimer is unenforceable, applicable law governs.</p>
+</section>
+<section aria-labelledby="termination">
+  <h2 id="termination">12. Ending use and deleting data</h2>
+  <p>You may delete your account and associated data at any time in <strong>Settings &rarr; delete account</strong>, which takes effect immediately, or by the other routes in the <a href="../privacy/#delete-account">account-deletion process</a>. Uninstalling or signing out is not account deletion.</p>
+  <p>We may restrict or terminate access for violations, safety or security reasons, legal requirements, or discontinuation of the service. We provide explanations, notice, and appeal opportunities where required by law and where doing so does not undermine safety or an investigation. Provisions that must continue by their nature, such as ownership, applicable retention duties, and dispute terms, survive termination.</p>
+</section>
+<section aria-labelledby="stores">
+  <h2 id="stores">13. Apple and Google distribution</h2>
+  <ul>
+    <li><strong>Apple:</strong> these service Terms are between you and the operator, not Apple. Subject to Apple's applicable license terms, we are responsible for the app, its content, support, and claims concerning it. Apple has no obligation to provide maintenance or support. For a failure to meet an applicable warranty, you may notify Apple; any purchase-price refund is governed by Apple's terms, and the app currently has no purchase price.</li>
+    <li>To the extent required by Apple's license terms, Apple and its subsidiaries are third-party beneficiaries of the applicable end-user agreement and may enforce it. You must follow Apple usage rules and applicable third-party agreements. You represent that your use complies with applicable export and sanctions laws, including restrictions relating to embargoed destinations and prohibited parties.</li>
+    <li><strong>Google Play:</strong> Google's applicable <a href="https://play.google.com/about/play-terms/">Play Terms</a> govern distribution and store services. Google is not a party to these service Terms and does not provide our app support.</li>
+    <li>Store policies and applicable law apply independently of these Terms.</li>
+  </ul>
+</section>
+<section aria-labelledby="disputes">
+  <h2 id="disputes">14. Disputes and general terms</h2>
+  <p>Please contact us first to seek an informal resolution, without delaying any deadline or urgent remedy available to you. We do not impose arbitration, waive class-action rights, or require an exclusive court through these Terms. Applicable law and jurisdiction are determined by the law that governs the dispute, including mandatory consumer protections and any right to bring a claim where you live.</p>
+  <p>If a provision is unenforceable, the remainder continues where possible. Failure to enforce a provision is not a waiver. A lawful transfer of the service does not remove your mandatory rights or our data-protection obligations. These Terms govern the service together with any applicable app license; the Privacy Policy explains processing and does not replace consent required by law.</p>
+</section>
+<section aria-labelledby="changes">
+  <h2 id="changes">15. Changes and notices</h2>
+  <p>We update the effective date when these Terms change. For material changes we provide notice and seek fresh agreement where required. New terms do not retroactively remove accrued rights. If you do not agree, stop using the service and delete your account. We may send service notices in the app, by an available notification channel, or through these pages, subject to applicable notice requirements.</p>
+</section>
+<section aria-labelledby="contact">
+  <h2 id="contact">16. Contact and support</h2>
+  <address><strong>Joshua Hou, developer and operator of Good Eats</strong><br><a href="https://github.com/hjosuh/good-eats/issues/new">Good Eats support on GitHub</a></address>
+  <p>To report content or users, use the in-app report option. GitHub issues are the currently published contact route and require a GitHub account. They are public: include only your Good Eats username and a non-sensitive summary, and request a private channel before sending personal details, security reports, or evidence. A dedicated private support email and postal contact are not currently published here.</p>
+</section>
+</main>
+<footer><a href="../privacy/">Privacy Policy</a> &middot; <a href="../privacy/#delete-account">Account deletion</a> &middot; <a href="#top">Back to top</a><p class="meta">Good Eats &middot; Terms describe the current service, not a guarantee of legal or store approval.</p></footer>
 </body>
 </html>

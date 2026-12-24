@@ -22,8 +22,26 @@
   <h1>good eats<span>.</span></h1>
   <p>Your download is starting. Open the file when it's done. Android may ask you to allow installs from your browser first.</p>
   <a class="button" href="https://expo.dev/artifacts/eas/yMzwhd6CmBUqQAGQPdlbUju7_FFOsi8VgFEikHCRN2w.apk">Download for Android</a>
-  <p>Once you're in, add the username from your invite in the circle tab.</p>
+  <section id="invited" hidden>
+    <h2 id="invited-title">Got the app?</h2>
+    <p>Tap this once it's installed. They'll be waiting for you when you sign up.</p>
+    <a class="button" id="add" href="#">Add them on Good Eats</a>
+  </section>
+  <p id="plain">Once you're in, add the username from your invite in the circle tab.</p>
   <footer><a href="../../">Privacy</a> <a href="../../terms/">Terms</a> <a href="../">On an iPhone?</a></footer>
 </main>
+<script>
+// Same as ../index.html: an invite's #username becomes a button that opens the app on that foodie.
+var who = /^#@?([a-z0-9_]{3,24})$/i.exec(location.hash);
+if (who) {
+  var name = who[1].toLowerCase();
+  document.getElementById('invited-title').textContent = 'Then add @' + name;
+  var add = document.getElementById('add');
+  add.textContent = 'Add @' + name;
+  add.href = 'goodeats://invite/' + name;
+  document.getElementById('invited').hidden = false;
+  document.getElementById('plain').hidden = true;
+}
+</script>
 </body>
 </html>

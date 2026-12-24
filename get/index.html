@@ -15,12 +15,15 @@
 <link rel="stylesheet" href="../style.css">
 </head>
 <body class="get">
-<!-- Older invites open this page. The Android button goes through android/index.html, which holds the APK link. On
+<!-- Invites open this page. A newer invite ends in #username (the app's lib/invite.ts writes it), and the script below
+     then names who sent it and offers a button that opens the app on their profile search. The part after # never
+     leaves the browser. Older invites have no #username and see the plain page. The Android button goes through android/index.html, which holds the APK link. On
      launch day, change the iPhone link below (and its words) to https://apps.apple.com/app/id6843276422, and the Android
      one there to Google Play. -->
 <main>
   <h1>good eats<span>.</span></h1>
   <p>See what your friends are eating, right now.</p>
+  <p id="from" hidden></p>
   <section class="iphone">
     <h2>iPhone</h2>
     <p>Good Eats is in beta. Apple's free TestFlight app installs it for you.</p>
@@ -31,7 +34,12 @@
     <p>Good Eats isn't on Google Play yet, so this downloads the app file. Open it when it's done. Android may ask you to allow installs from your browser first.</p>
     <a class="button" href="android/">Download for Android</a>
   </section>
-  <p>Already have it? Open the app and add the username from your invite in the circle tab.</p>
+  <section id="invited" hidden>
+    <h2 id="invited-title">Got the app?</h2>
+    <p>Come back here once it's installed and tap this. They'll be waiting for you when you sign up.</p>
+    <a class="button" id="add" href="#">Add them on Good Eats</a>
+  </section>
+  <p id="plain">Already have it? Open the app and add the username from your invite in the circle tab.</p>
   <footer><a href="../">Privacy</a> <a href="../terms/">Terms</a></footer>
 </main>
 <script>
@@ -39,6 +47,23 @@
 var ua = navigator.userAgent;
 if (/android/i.test(ua)) document.documentElement.className = 'droid';
 else if (/iphone|ipad|ipod/i.test(ua)) document.documentElement.className = 'ios';
+// A newer invite names who sent it after the #. Only a real-looking username is used, and only as text.
+var who = /^#@?([a-z0-9_]{3,24})$/i.exec(location.hash);
+if (who) {
+  var name = who[1].toLowerCase();
+  var from = document.getElementById('from');
+  from.textContent = '@' + name + ' invited you.';
+  from.hidden = false;
+  document.getElementById('invited-title').textContent = 'Then add @' + name;
+  var add = document.getElementById('add');
+  add.textContent = 'Add @' + name;
+  add.href = 'goodeats://invite/' + name;
+  document.getElementById('invited').hidden = false;
+  document.getElementById('plain').hidden = true;
+  // The Android download page offers the same button.
+  var apk = document.querySelector('.android .button');
+  apk.href = apk.getAttribute('href') + '#' + name;
+}
 </script>
 </body>
 </html>

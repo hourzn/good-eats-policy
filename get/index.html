@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="robots" content="noindex">
+<meta name="description" content="See what your friends are eating, right now.">
+<meta property="og:title" content="Get Good Eats">
+<meta property="og:description" content="See what your friends are eating, right now.">
+<meta property="og:type" content="website">
+<title>Get Good Eats</title>
+<style>
+:root{color-scheme:light dark;--bg:#fafbf8;--fg:#15221e;--muted:#52645d;--accent:#075e50;--on:#fff;--card:#eef4ef}
+*{box-sizing:border-box}body{margin:0;min-height:100vh;display:grid;place-items:center;background:var(--bg);color:var(--fg);font:17px/1.6 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+main{width:100%;max-width:440px;padding:1.5rem}h1{font-size:2.6rem;line-height:1.1;margin:0}h1 span,a{color:var(--accent)}h2{font-size:1.1rem;margin:0 0 .3rem}p{margin:.4rem 0;color:var(--muted)}
+section{margin-top:1.2rem;padding:1.2rem;background:var(--card);border-radius:16px}.button{display:block;margin-top:.9rem;padding:.85rem 1rem;border-radius:999px;background:var(--accent);color:var(--on);font-weight:650;text-align:center;text-decoration:none}
+a:focus-visible{outline:3px solid var(--accent);outline-offset:4px}footer{margin-top:1.5rem;font-size:.9rem}
+.ios .android,.droid .iphone{display:none}
+@media(prefers-color-scheme:dark){:root{--bg:#101814;--fg:#edf4ef;--muted:#afc1b6;--accent:#8cdfc3;--on:#10231c;--card:#1c2b23}}
+</style>
+</head>
+<body>
+<!-- Every invite from the app opens this page. On launch day, change the two links below (and their words) to
+     https://apps.apple.com/app/id6843276422 and https://play.google.com/store/apps/details?id=com.hjosuh.goodeats.
+     The app itself needs no update. -->
+<main>
+  <h1>good eats<span>.</span></h1>
+  <p>See what your friends are eating, right now.</p>
+  <section class="iphone">
+    <h2>iPhone</h2>
+    <p>Good Eats is in beta. Apple's free TestFlight app installs it for you.</p>
+    <a class="button" href="https://testflight.apple.com/join/CtNGVHmZ">Get it on iPhone</a>
+  </section>
+  <section class="android">
+    <h2>Android</h2>
+    <p>Good Eats isn't on Google Play yet, so this downloads the app file. Open it when it's done. Android may ask you to allow installs from your browser first.</p>
+    <a class="button" href="https://expo.dev/artifacts/eas/Bb0I6prD7pXoEw2DgcE1p9WFkL95Gcs2s431-JkjKtA.apk">Download for Android</a>
+  </section>
+  <p>Already have it? Open the app and add the username from your invite in the circle tab.</p>
+  <footer><a href="../">Privacy</a> &middot; <a href="../terms/">Terms</a></footer>
+</main>
+<script>
+// Phones only see their own link. Computers see both.
+var ua = navigator.userAgent;
+if (/android/i.test(ua)) document.documentElement.className = 'droid';
+else if (/iphone|ipad|ipod/i.test(ua)) document.documentElement.className = 'ios';
+</script>
+</body>
+</html>

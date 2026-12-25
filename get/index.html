@@ -16,8 +16,8 @@
 </head>
 <body class="get">
 <!-- Invites open this page. A newer invite ends in #username (the app's lib/invite.ts writes it), and the script below
-     then names who sent it and offers a button that opens the app on their profile search. The part after # never
-     leaves the browser. Older invites have no #username and see the plain page. The Android button goes through android/index.html, which holds the APK link. On
+     then names who sent it, copies the invite when a download button is tapped (so the app can find it after the
+     install), and offers a button that opens the app and adds them. The part after # never leaves the browser. Older invites have no #username and see the plain page. The Android button goes through android/index.html, which holds the APK link. On
      launch day, change the iPhone link below (and its words) to https://apps.apple.com/app/id6843276422, and the Android
      one there to Google Play. -->
 <main>
@@ -36,7 +36,7 @@
   </section>
   <section id="invited" hidden>
     <h2 id="invited-title">Got the app?</h2>
-    <p>Come back here once it's installed and tap this. They'll be waiting for you when you sign up.</p>
+    <p><span class="for-ios">Your invite comes with you: when you sign up, tap Paste on the friends step and they're added for you.</span> <span class="for-droid">Your invite comes with you, so they're added for you when you sign up.</span> If that doesn't happen, come back here once it's installed and tap this.</p>
     <a class="button" id="add" href="#">Add them on Good Eats</a>
   </section>
   <p id="plain">Already have it? Open the app and add the username from your invite in the circle tab.</p>
@@ -63,6 +63,28 @@ if (who) {
   // The Android download page offers the same button.
   var apk = document.querySelector('.android .button');
   apk.href = apk.getAttribute('href') + '#' + name;
+  // Tapping a download button also copies the invite link, so it is still there after the install: on Android the app
+  // looks for it at sign-up, and on iPhone the sign-up screen has a paste button. Best effort; the tap carries on as usual.
+  var invite = 'https://hourzn.github.io/good-eats-policy/get/#' + name;
+  // Copied the old way first, because that finishes before the tap moves on to the next page; the newer clipboard call
+  // can be cut off by leaving.
+  var keep = function () {
+    var done = false;
+    try {
+      var box = document.createElement('textarea');
+      box.value = invite;
+      box.setAttribute('readonly', '');
+      box.style.cssText = 'position:fixed;top:0;left:0;opacity:0;font-size:16px';
+      document.body.appendChild(box);
+      box.select();
+      box.setSelectionRange(0, invite.length);
+      done = document.execCommand('copy');
+      document.body.removeChild(box);
+    } catch (e) {}
+    if (!done) try { navigator.clipboard.writeText(invite).catch(function () {}); } catch (e) {}
+  };
+  apk.addEventListener('click', keep);
+  document.querySelector('.iphone .button').addEventListener('click', keep);
 }
 </script>
 </body>

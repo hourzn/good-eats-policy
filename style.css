@@ -67,7 +67,7 @@ footer{display:flex;flex-wrap:wrap;gap:.5rem 1.25rem;margin-top:3rem;padding-top
 .get section,.get main>section:not(.notice){margin-top:1rem;padding:1.25rem;border:0;border-radius:18px;background:var(--card)}
 .get footer{margin-top:1.25rem;padding:0}
 .button{display:block;margin-top:1rem;padding:.9rem 1rem;border-radius:999px;background:var(--accent);color:var(--on-accent);font-weight:600;text-align:center;text-decoration:none}
-.ios .android,.droid .iphone{display:none}
+.ios .android,.droid .iphone,.ios .for-droid,.droid .for-ios{display:none}
 
 /* On a phone, each table row becomes its own block. */
 @media(max-width:600px){

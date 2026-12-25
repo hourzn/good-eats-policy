@@ -24,7 +24,7 @@
   <a class="button" href="https://expo.dev/artifacts/eas/Ryap4SuAxLuhLNhTi1GOmNqw-QRW164FDjNxmXtCLr8.apk">Download for Android</a>
   <section id="invited" hidden>
     <h2 id="invited-title">Got the app?</h2>
-    <p>Tap this once it's installed. They'll be waiting for you when you sign up.</p>
+    <p>Your invite comes with you, so they're added for you when you sign up. If that doesn't happen, tap this once it's installed.</p>
     <a class="button" id="add" href="#">Add them on Good Eats</a>
   </section>
   <p id="plain">Once you're in, add the username from your invite in the circle tab.</p>
@@ -41,6 +41,24 @@ if (who) {
   add.href = 'goodeats://invite/' + name;
   document.getElementById('invited').hidden = false;
   document.getElementById('plain').hidden = true;
+  // The button on ../index.html already copied the invite for the app to find. This one does too, for anyone who
+  // landed here directly.
+  var invite = 'https://hourzn.github.io/good-eats-policy/get/#' + name;
+  document.querySelector('main > .button').addEventListener('click', function () {
+    var done = false;
+    try {
+      var box = document.createElement('textarea');
+      box.value = invite;
+      box.setAttribute('readonly', '');
+      box.style.cssText = 'position:fixed;top:0;left:0;opacity:0;font-size:16px';
+      document.body.appendChild(box);
+      box.select();
+      box.setSelectionRange(0, invite.length);
+      done = document.execCommand('copy');
+      document.body.removeChild(box);
+    } catch (e) {}
+    if (!done) try { navigator.clipboard.writeText(invite).catch(function () {}); } catch (e) {}
+  });
 }
 </script>
 </body>
